@@ -5,7 +5,7 @@
         div.classList.add("square");
         div.id = i;
         //div.addEventListener("mouseover", mouseHover);
-        div.addEventListener("mousedown", mouseDown);
+        div.onmousedown = mouseDown();
         document.getElementById("field").appendChild(div);
     }
 }
