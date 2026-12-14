@@ -1,7 +1,7 @@
 #field {
     position: absolute;
     left: calc(50% - 200px);
-    top: 50%;
+    top: calc(50% - 200px);
     width: 400px;
     height: 400px;
     background-color: rgb(0, 0, 0);
