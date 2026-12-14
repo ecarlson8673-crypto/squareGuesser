@@ -4,6 +4,8 @@
         let div = document.createElement("div");
         div.classList.add("square");
         div.id = i;
+        div.onmouseover(mouseHover);
+        div.onmousedown(mouseDown);
         document.getElementById("field").appendChild(div);
     }
 }
