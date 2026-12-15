@@ -35,5 +35,18 @@
         }
     }
 
+    // display the values of the rows and columns
+    let value = "";
+    for (let i = 0; i < fieldWidth; i++) {
+        value = value + "" + column[i] + "  ";
+    }
+    document.getElementById("topField").innerHTML = value;
+    
+    value = "";
+    for (let i = 0; i < fieldHeight; i++) {
+        value = value + "" + row[i] + "<br>";
+    }
+    document.getElementById("leftField").innerHTML = value;
+
     document.getElementById("ex").innerHTML = column + " " + row;
 }
