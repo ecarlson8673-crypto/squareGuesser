@@ -4,6 +4,10 @@
     <link rel="stylesheet" href="styles.css">
     <body>
         <div id="field"></div>
+
+        <!-- the number around the field-->
+        <div id="topField"></div>
+        <div id="leftField"></div>
         <div id="ex"></div>
     </body>
     <script>
@@ -17,7 +21,24 @@
         for (let i = 0; i < fieldWidth * fieldHeight; i++) {
             clicked[i] = false;
         }
+
+        // the number of squares in each column and row
+        var column = [];
+        for (let i = 0; i < fieldWidth; i++) {
+            column[i] = 0;
+        }
+        var row = [];
+        for (let i = 0; i < fieldHeight; i++) {
+            row[i] = 0;
+        }
     </script>
     <script src="javascript/createField.js"></script>
     <script src="javascript/functionsForField.js"></script>
+    <script src="javascript/placeSquares.js"></script>
 </html>
+
+<!-- The reason
+ While walking through a field you realize you lost all of the change in your pocket.
+ Now you need to find it. Good luck!
+
+-->

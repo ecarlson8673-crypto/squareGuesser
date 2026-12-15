@@ -12,9 +12,8 @@ function mouseDown(event) {
         if (clicked[Number(currentID)] == false) {
             document.getElementById(currentID).style.backgroundColor = `rgb(${90}, ${120}, ${225})`;
         } else {
-            document.getElementById(currentID).style.backgroundColor = `rgb(${0}, ${0}, ${0})`;
+            document.getElementById(currentID).style.backgroundColor = `rgb(${255}, ${255}, ${255})`;
         }
         clicked[Number(currentID)] = !clicked[Number(currentID)];
     }
-    document.getElementById("ex").innerHTML = currentID + " " + typeof Number(currentID);
 }
