@@ -38,7 +38,7 @@
     // display the values of the rows and columns
     let value = "";
     for (let i = 0; i < fieldWidth; i++) {
-        value = value + "" + column[i] + "\xa0\xa0";
+        value = value + "" + column[i] + "\xa0\xa0\xa0";
     }
     document.getElementById("topField").innerHTML = value;
     
