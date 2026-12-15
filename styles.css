@@ -19,11 +19,11 @@
     position: absolute;
     left: calc(50% - 200px);
     bottom: calc(50% + 200px);
-    height: 400px;
+    width: 400px;
 }
 #leftField {
     position: absolute;
     right: calc(50% + 205px);
     top: calc(50% - 200px);
-    width: 400px;
+    height: 400px;
 }
