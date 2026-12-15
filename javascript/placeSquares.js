@@ -44,7 +44,7 @@
     
     value = "";
     for (let i = 0; i < fieldHeight; i++) {
-        value = value + "" + row[i] + "<br><br>";
+        value = value + "" + row[i] + "<br>";
     }
     document.getElementById("leftField").innerHTML = value;
 
