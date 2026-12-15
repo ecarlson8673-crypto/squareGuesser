@@ -22,6 +22,6 @@
 }
 #leftField {
     position: absolute;
-    right: calc(50% + 210px);
+    right: calc(50% + 205px);
     top: calc(50% - 200px);
 }
