@@ -10,7 +10,7 @@
     }
     // randomize square position
     for (let i = square.length() - 1; i > 0; i--) {
-        let j = Math.round(math.random() * (i + 1));
+        let j = math.round(math.random() * (i + 1));
         [square[i], square[j]] = [square[j], square[i]];
     }
 
