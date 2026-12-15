@@ -14,3 +14,14 @@
     border-color: rgb(0, 0, 0);
     border-width: 2px;
 }
+
+#topField {
+    position: absolute;
+    left: calc(50% - 200px);
+    bottom: calc(50% + 200px);
+}
+#leftField {
+    position: absolute;
+    left: calc(50% - 200px);
+    top: calc(50% - 200px);
+}
