@@ -5,9 +5,9 @@ function mouseHover(i) {
 }
 
 document.addEventListener("mousedown", mouseDown);
-function mouseDown(i) {
+function mouseDown() {
     // get the current id of the element pressed
-    let target = i.currentTarget.id;
-    document.getElementById(target).style.backgroundColor = `rgb(${0}, ${0}, ${0})`;
+    let test = Event.currentTarget.id;
+    document.getElementById(test).style.backgroundColor = `rgb(${0}, ${0}, ${0})`;
     document.getElementById("ex").innerHTML = "Worked";
 }
