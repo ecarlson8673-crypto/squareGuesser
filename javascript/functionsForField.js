@@ -8,7 +8,7 @@ document.addEventListener("mousedown", mouseDown);
 function mouseDown(event) {
     // get the current id of the element pressed
     let currentID = event.target.id || "No ID";
-    if (currentID != "No ID" && !currentID.includes(/[a-z]/gi)) {
+    if (currentID != "No ID" && currentID.search(/[a-z]/gi) == -1) {
         if (clicked[Number(currentID)] == false) {
             document.getElementById(currentID).style.backgroundColor = `rgb(${90}, ${120}, ${225})`;
         } else {
