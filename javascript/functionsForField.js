@@ -8,8 +8,8 @@ document.addEventListener("mousedown", mouseDown);
 function mouseDown(event) {
     // get the current id of the element pressed
     let currentID = event.target.id || "No ID";
-    if (currentID != "No ID" && typeof currentID == "number") {
+    if (currentID != "No ID" && Number(currentID) != "NaN") {
         document.getElementById(currentID).style.backgroundColor = `rgb(${90}, ${120}, ${225})`;
     }
-    document.getElementById("ex").innerHTML = currentID + " " + typeof currentID;
+    document.getElementById("ex").innerHTML = currentID + " " + typeof Number(currentID);
 }
