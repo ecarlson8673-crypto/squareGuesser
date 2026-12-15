@@ -10,7 +10,7 @@
     }
     // randomize square position
     for (let i = square.length - 1; i > 0; i--) {
-        let j = math.round(math.random() * (i + 1));
+        let j = Math.round(Math.random() * (i + 1));
         [square[i], square[j]] = [square[j], square[i]];
     }
 
@@ -31,7 +31,7 @@
     // find how many squares are in each row
     for (let i = 0; i < fieldWidth * fieldHeight; i++) {
         if (square[i] == true) {
-            row[math.round(i / (fieldWidth - 1))] += 1;
+            row[Math.floor(i / (fieldWidth - 1))] += 1;
         }
     }
 
