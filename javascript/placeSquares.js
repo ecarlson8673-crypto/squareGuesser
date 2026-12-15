@@ -36,7 +36,7 @@
     }
 
     // display the values of the rows and columns
-    let value = "";
+    let value = "\xa0";
     for (let i = 0; i < fieldWidth; i++) {
         value = value + "" + column[i] + "\xa0\xa0\xa0";
     }
