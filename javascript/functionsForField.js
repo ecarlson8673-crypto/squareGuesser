@@ -16,5 +16,4 @@ function mouseDown(event) {
         }
         clicked[Number(currentID)] = !clicked[Number(currentID)];
     }
-    document.getElementById("ex").innerHTML = Number(currentID) + " " + typeof Number(currentID);
 }

@@ -43,6 +43,8 @@
         }
 
         // tell the user they won
-        document.getElementById("ex").innerHTML = "You Won";
+        if (won == true) {
+            document.getElementById("ex").innerHTML = "You Won";
+        }
     }
 }
