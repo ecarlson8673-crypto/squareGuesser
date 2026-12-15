@@ -11,6 +11,12 @@
         // number of tiles across and high
         var fieldWidth = 16;
         var fieldHeight = 16;
+
+        // store whether square has been clicked or not
+        var clicked = [];
+        for (let i = 0; i < fieldWidth * fieldHeight; i++) {
+            clicked[i] = false;
+        }
     </script>
     <script src="javascript/createField.js"></script>
     <script src="javascript/functionsForField.js"></script>

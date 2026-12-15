@@ -9,7 +9,12 @@ function mouseDown(event) {
     // get the current id of the element pressed
     let currentID = event.target.id || "No ID";
     if (currentID != "No ID" && Number(currentID) != "NaN") {
-        document.getElementById(currentID).style.backgroundColor = `rgb(${90}, ${120}, ${225})`;
+        if (clicked[Number(currentID)] == false) {
+            document.getElementById(currentID).style.backgroundColor = `rgb(${90}, ${120}, ${225})`;
+        } else {
+            document.getElementById(currentID).style.backgroundColor = `rgb(${0}, ${0}, ${0})`;
+        }
+        clicked[Number(currentID)] = !clicked[Number(currentID)];
     }
     document.getElementById("ex").innerHTML = currentID + " " + typeof Number(currentID);
 }
