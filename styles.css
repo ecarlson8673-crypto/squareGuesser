@@ -24,8 +24,8 @@
 }
 #leftField {
     position: absolute;
-    right: calc(50% + 205px);
+    right: calc(50% + 200px);
     top: calc(50% - 200px);
     height: 400px;
-    font-size: 131.2%;
+    font-size: 132%;
 }
