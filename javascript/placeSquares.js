@@ -47,6 +47,4 @@
         value = value + "" + row[i] + "<br>";
     }
     document.getElementById("leftField").innerHTML = value;
-
-    document.getElementById("ex").innerHTML = column + " " + row;
 }
