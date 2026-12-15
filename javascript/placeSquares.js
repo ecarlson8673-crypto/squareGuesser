@@ -18,7 +18,7 @@
     let j = 0;
     for (let i = 0; i < fieldWidth * fieldHeight; i++) {
         if (square[i] == true) {
-            column[j] += 1;
+            column[j]++;
         }
         // increase j
         if (j == fieldWidth - 1) {
@@ -31,7 +31,7 @@
     // find how many squares are in each row
     for (let i = 0; i < fieldWidth * fieldHeight; i++) {
         if (square[i] == true) {
-            row[Math.floor((i + 1) / fieldWidth)] += 1;
+            row[Math.floor((i + 1) / fieldHeight)]++;
         }
     }
 
