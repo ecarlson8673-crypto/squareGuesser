@@ -38,7 +38,7 @@
     // display the values of the rows and columns
     let value = "";
     for (let i = 0; i < fieldWidth; i++) {
-        value = value + "" + column[i] + "  ";
+        value = value + "" + column[i] + "<pre>   </pre>";
     }
     document.getElementById("topField").innerHTML = value;
     
