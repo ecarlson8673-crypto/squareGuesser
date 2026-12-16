@@ -15,12 +15,14 @@
 #easy {
     position: absolute;
     right: calc(50% + 25px);
-    top: 20%;
+    top: 25%;
+    font-size: 2vw;
 }
 #hard {
     position: absolute;
     left: calc(50% + 25px);
-    top: 20%;
+    top: 25%;
+    font-size: 2vw;
 }
 
 #fieldOne {
