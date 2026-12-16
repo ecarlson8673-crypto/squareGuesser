@@ -2,8 +2,8 @@
     position: absolute;
     left: calc(50% - 31.892%);
     top: 5%;
-    /*width: 63.785%;
-    height: 14.045%;*/
+    margin-left: 10px;
+    margin-right: 10px;
     font-size: 5vw;
     text-align: center;
     background-color: rgb(220, 220, 220);
