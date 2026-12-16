@@ -1,9 +1,10 @@
 #welcome {
     position: absolute;
-    left: calc(50% - 200px);
-    width: 200px;
+    left: calc(50% - 350px);
+    width: 700px;
     height: 100px;
     font-size: 75px;
+    background-color: rgb(220, 220, 220);
 }
 
 #fieldOne {
