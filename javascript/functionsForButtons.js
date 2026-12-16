@@ -12,6 +12,9 @@
             div.id = i;
             document.getElementById("fieldOne").appendChild(div);
         }
+
+        // set which game is being played
+        game = 1;
     }
 
     // make field two visable for hard daily challenge
@@ -25,6 +28,9 @@
             div.id = i;
             document.getElementById("fieldTwo").appendChild(div);
         }
+
+        // set which game is being played
+        game = 2;
     }
 
     // hide welcome screen
