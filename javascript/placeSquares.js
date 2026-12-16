@@ -40,11 +40,11 @@
     for (let i = 0; i < fieldWidth; i++) {
         value = value + "" + column[i] + "\xa0\xa0\xa0";
     }
-    document.getElementById("topField").innerHTML = value;
+    document.getElementById("topFieldOne").innerHTML = value;
     
     value = "";
     for (let i = 0; i < fieldHeight; i++) {
         value = value + "" + row[i] + "<br>";
     }
-    document.getElementById("leftField").innerHTML = value;
+    document.getElementById("leftFieldOne").innerHTML = value;
 }

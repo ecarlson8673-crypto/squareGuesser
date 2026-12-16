@@ -4,6 +4,6 @@
         let div = document.createElement("div");
         div.classList.add("square");
         div.id = i;
-        document.getElementById("field").appendChild(div);
+        document.getElementById("fieldOne").appendChild(div);
     }
 }

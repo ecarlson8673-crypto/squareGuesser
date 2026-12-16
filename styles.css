@@ -1,4 +1,4 @@
-#field {
+#fieldOne {
     position: absolute;
     left: calc(50% - 200px);
     top: calc(50% - 200px);
@@ -15,14 +15,14 @@
     border-width: 2px;
 }
 
-#topField {
+#topFieldOne {
     position: absolute;
     left: calc(50% - 195px);
     bottom: calc(50% + 200px);
     width: 400px;
     font-size: 195%;
 }
-#leftField {
+#leftFieldOne {
     position: absolute;
     right: calc(50% + 205px);
     top: calc(50% - 205px);

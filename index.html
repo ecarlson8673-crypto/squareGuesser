@@ -3,14 +3,19 @@
     <title>Guess the Square</title>
     <link rel="stylesheet" href="styles.css">
     <body>
-        <div id="field"></div>
+        <div id="fieldOne"></div>
 
         <!-- the number around the field-->
-        <div id="topField"></div>
-        <div id="leftField"></div>
+        <div id="topFieldOne"></div>
+        <div id="leftFieldOne"></div>
         <div id="ex"></div>
     </body>
     <script>
+        // hide elements on start
+        document.getElementById("fieldOne").style.display = "none";
+        document.getElementById("topFieldOne").style.display = "none";
+        document.getElementById("leftFieldOne").style.display = "none";
+
         // global variables
         // number of tiles across and high
         var fieldWidth = 10;
