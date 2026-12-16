@@ -2,10 +2,10 @@
 {
     // make the field visable for easy daily challenge
     function easy() {
-        hide();
         document.getElementById("fieldOne").style.display = "";
         document.getElementById("leftFieldOne").style.display = "";
         document.getElementById("topFieldOne").style.display = "";
+        hide();
     }
 
     function hard() {
