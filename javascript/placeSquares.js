@@ -1,4 +1,4 @@
-{
+function placeSquaresOne() {
     // randomly place squares
     let square = [];
     for (let i = 0; i < fieldWidth * fieldHeight; i++) {
@@ -47,4 +47,8 @@
         value = value + "" + row[i] + "<br>";
     }
     document.getElementById("leftFieldOne").innerHTML = value;
+}
+
+function placeSquaresTwo() {
+    
 }

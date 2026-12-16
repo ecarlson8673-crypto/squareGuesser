@@ -15,6 +15,9 @@
 
         // set which game is being played
         game = 1;
+
+        // place the squares
+        placeSquaresOne();
     }
 
     // make field two visable for hard daily challenge
@@ -31,6 +34,9 @@
 
         // set which game is being played
         game = 2;
+
+        // place the squares
+        placeSquaresTwo();
     }
 
     // hide welcome screen
