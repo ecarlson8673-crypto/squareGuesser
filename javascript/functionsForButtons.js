@@ -1,21 +1,30 @@
 // the functions to make the buttons
 {
-    // field one
-    /*document.getElementById("fieldOne").style.display = "none";
-    document.getElementById("topFieldOne").style.display = "none";
-    document.getElementById("leftFieldOne").style.display = "none";*/
-
-    // make the field visable for easy daily challenge
+    // make the field one visable for easy daily challenge
     function easy() {
-        /*document.getElementById("fieldOne").style.display = "flex";
-        document.getElementById("leftFieldOne").style.display = "";
-        document.getElementById("topFieldOne").style.display = "";*/
         document.getElementById("One").style.display = "";
         hide();
+
+        // create the tiles for field one
+        for (let i = 0; i < fieldWidth * fieldHeight; i++) {
+            let div = document.createElement("div");
+            div.classList.add("square");
+            div.id = i;
+            document.getElementById("fieldOne").appendChild(div);
+        }
     }
 
+    // make field two visable for hard daily challenge
     function hard() {
+        document.getElementById("Two").style.display = "";
         hide();
+        // create the tiles for field two
+        for (let i = 0; i < fieldWidth * fieldHeight; i++) {
+            let div = document.createElement("div");
+            div.classList.add("square");
+            div.id = i;
+            document.getElementById("fieldTwo").appendChild(div);
+        }
     }
 
     // hide welcome screen
@@ -25,3 +34,4 @@
         document.getElementById("hard").style.display = "none";
     }
 }
+
