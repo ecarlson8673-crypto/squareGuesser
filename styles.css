@@ -20,12 +20,12 @@
     left: calc(50% - 200px);
     bottom: calc(50% + 200px);
     width: 400px;
-    font-size: 120%;
+    font-size: 180%;
 }
 #leftField {
     position: absolute;
     right: calc(50% + 205px);
     top: calc(50% - 205px);
     height: 400px;
-    font-size: 132%;
+    font-size: 190%;
 }
