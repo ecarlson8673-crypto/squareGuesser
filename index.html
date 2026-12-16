@@ -53,6 +53,11 @@
         for (let i = 0; i < fieldHeight; i++) {
             row[i] = 0;
         }
+        // number of squares in diagonal for hard
+        var diagonal = [];
+        for (let i = 0; i < fieldHeight + fieldWidth - 1; i++) {
+            diagonal[i] = 0;
+        }
 
         // which game is being played
         var game = 0;
@@ -63,9 +68,6 @@
     <script src="javascript/placeSquares.js"></script>
     <script src="javascript/chechWin.js"></script>
     <script src="javascript/functionsForButtons.js"></script>
-    <script>
-        document.getElementById("ex").innerHTML = "Javascript Worked";
-    </script>
 </html>
 
 <!-- The reason
