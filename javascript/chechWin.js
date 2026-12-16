@@ -8,7 +8,7 @@
             inColumn[i] = 0;
         }
         let j = 0;
-        for (let i = 0; i < fieldWidth; i++) {
+        for (let i = 0; i < fieldWidth * fieldHeight; i++) {
             if (clicked[i] == true) {
                 inColumn[j]++;
             }
@@ -23,7 +23,7 @@
         for (let i = 0; i < fieldHeight; i++) {
             inRow[i] = 0;
         }
-        for (let i = 0; i < fieldWidth; i++) {
+        for (let i = 0; i < fieldWidth * fieldHeight; i++) {
             if (clicked[i] == true) {
                 inRow[Math.floor((i + 2) / fieldHeight)]++;
             }
