@@ -19,12 +19,18 @@
     font-size: 2vw;
     border-width: 5px;
 }
+#easy:active {
+    background-color: rgb(75, 75, 75);
+}
 #hard {
     position: absolute;
     left: calc(50% + 25px);
     top: 25%;
     font-size: 2vw;
     border-width: 5px;
+}
+#hard:active {
+    background-color: rgb(75, 75, 75);
 }
 
 #fieldOne {
