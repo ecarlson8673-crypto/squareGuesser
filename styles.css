@@ -1,3 +1,11 @@
+#welcome {
+    position: absolute;
+    left: calc(50% - 200px);
+    width: 200px;
+    height: 100px;
+    font-size: 75px;
+}
+
 #fieldOne {
     position: absolute;
     left: calc(50% - 200px);
