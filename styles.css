@@ -17,12 +17,14 @@
     right: calc(50% + 25px);
     top: 25%;
     font-size: 2vw;
+    border-width: 5px;
 }
 #hard {
     position: absolute;
     left: calc(50% + 25px);
     top: 25%;
     font-size: 2vw;
+    border-width: 5px;
 }
 
 #fieldOne {
