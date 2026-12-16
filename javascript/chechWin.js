@@ -3,6 +3,13 @@
     // check if the player has won every time the mouse is pressed
     document.addEventListener("mousedown", checkWin);
     function checkWin() {
+        if (game == 1) {
+            winOne();
+        } else if (game == 2) {
+            winTwo();
+        }
+    }
+    function winOne() {
         let inColumn = [];
         for (let i = 0; i < fieldWidth; i++) {
             inColumn[i] = 0;
@@ -28,7 +35,7 @@
                 inRow[Math.floor(i / fieldHeight)]++;
             }
         }
-
+    
         // check if there is enough squares in each row and column
         let won = true;
         for (let i = 0; i < fieldWidth; i++) {
@@ -41,12 +48,17 @@
                 won = false;
             }
         }
-
+    
         // tell the user they won
         if (won == true) {
             document.getElementById("ex").innerHTML = "You Won";
         }/* else {
             document.getElementById("ex").innerHTML = inColumn + " " + inRow;
         }*/
+
+    }
+
+    function winTwo() {
+        
     }
 }

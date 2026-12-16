@@ -64,3 +64,12 @@
     height: 400px;
     font-size: 210%;
 }
+
+#fieldTwo {
+    position: absolute;
+    left: calc(50% - 200px);
+    top: calc(50% - 200px);
+    width: 400px;
+    display: flex;
+    flex-wrap: wrap;
+}
