@@ -40,7 +40,6 @@
     width: 400px;
     display: flex;
     flex-wrap: wrap;
-    background-color: rgb(0, 0, 0);
 }
 .square {
     width: 36px;
