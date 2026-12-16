@@ -25,7 +25,7 @@
         }
         for (let i = 0; i < fieldWidth * fieldHeight; i++) {
             if (clicked[i] == true) {
-                inRow[Math.floor((i + 2) / fieldHeight)]++;
+                inRow[Math.floor(i / fieldHeight)]++;
             }
         }
 
