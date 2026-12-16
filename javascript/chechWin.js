@@ -43,9 +43,9 @@
         }
 
         // tell the user they won
-        /*if (won == true) {
+        if (won == true) {
             document.getElementById("ex").innerHTML = "You Won";
-        } else {
+        }/* else {
             document.getElementById("ex").innerHTML = inColumn + " " + inRow;
         }*/
     }
