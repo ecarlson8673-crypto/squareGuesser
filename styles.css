@@ -12,6 +12,16 @@
     border-width: 10px;
     border-radius: 25px;
 }
+#easy {
+    position: absolute;
+    right: calc(50% + 25px);
+    top: 20%;
+}
+#hard {
+    position: absolute;
+    left: calc(50% + 25px);
+    top: 20%;
+}
 
 #fieldOne {
     position: absolute;
