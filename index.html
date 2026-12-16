@@ -8,11 +8,22 @@
         <button id="easy" onclick="easy()">Daily Challenge: Easy</button>
         <button id="hard" onclick="hard()">Daily Challenge: Hard</button>
 
-        <div id="fieldOne"></div>
+        <div id="One">
+            <div id="fieldOne"></div>
 
-        <!-- the number around the field-->
-        <div id="topFieldOne"></div>
-        <div id="leftFieldOne"></div>
+            <!-- the numbers around the field-->
+            <div id="topFieldOne"></div>
+            <div id="leftFieldOne"></div>
+        </div>
+        <div id="Two">
+            <div id="fieldTwo"></div>
+
+            <!-- the nubmers around the field -->
+            <div id="topFieldTwo"></div>
+            <div id="leftFieldTwo"></div>
+            <div id="rightFieldTwo"></div>
+            <div id="bottomFieldTwo"></div>
+        </div>
         <div id="ex"></div>
     </body>
     <script>
@@ -20,6 +31,11 @@
         document.getElementById("fieldOne").style.display = "none";
         document.getElementById("topFieldOne").style.display = "none";
         document.getElementById("leftFieldOne").style.display = "none";
+        document.getElementById("fieldTwo").style.display = "none";
+        document.getElementById("topFieldTwo").style.display = "none";
+        document.getElementById("leftFieldTwo").style.display = "none";
+        document.getElementById("rightFieldTwo").style.display = "none";
+        document.getElementById("bottomeFieldTwo").style.display = "none";
 
         // global variables
         // number of tiles across and high
