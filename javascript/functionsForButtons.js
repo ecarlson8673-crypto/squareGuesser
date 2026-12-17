@@ -23,6 +23,9 @@
 
     // make field two visable for hard daily challenge
     function hard() {
+        fieldWidth = 5;
+        fieldHeight = 5;
+
         document.getElementById("Two").style.display = "";
         hide();
         // create the tiles for field two
@@ -30,6 +33,8 @@
             let div = document.createElement("div");
             div.classList.add("square");
             div.id = i;
+            div.style.width = `${76}px`;
+            div.style.height = `${76}px`;
             document.getElementById("fieldTwo").appendChild(div);
         }
 
