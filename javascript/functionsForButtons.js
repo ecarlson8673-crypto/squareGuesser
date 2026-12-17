@@ -25,7 +25,7 @@
         document.getElementById("Two").style.display = "";
         hide();
         // create the tiles for field two
-        let j = 2;
+        let j = 1;
         for (let i = 0; i < fieldWidth * fieldHeight; i++) {
             let div = document.createElement("div");
             div.classList.add("square");
