@@ -45,7 +45,7 @@
                 }
 
                 // increase j
-                if (k <= 2) {
+                if (k >= 2) {
                     k = 0;
                 } else {
                     k++;
