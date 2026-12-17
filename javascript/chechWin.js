@@ -62,7 +62,7 @@
         // check if all the squares where correctly found
         let done = true;
         for (let i = 0; i < fieldWidth * fieldHeight; i++) {
-            if (square[i] == true && clicked[i] == false) {
+            if (square[i] == true && clicked[i] == false || square[i] == false && clicked[i] == true) {
                 done = false;
             }
         }
