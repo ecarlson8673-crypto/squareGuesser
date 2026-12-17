@@ -10,6 +10,7 @@
             let div = document.createElement("div");
             div.classList.add("square");
             div.id = i;
+            color[i] = `rgb(${200}, ${200}, ${200})`;
             document.getElementById("fieldOne").appendChild(div);
         }
 
@@ -29,7 +30,6 @@
             let div = document.createElement("div");
             div.classList.add("square");
             div.id = i;
-            color[i] = `rgb(${200}, ${200}, ${200})`;
             document.getElementById("fieldTwo").appendChild(div);
         }
 
