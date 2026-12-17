@@ -99,15 +99,17 @@ function placeSquaresTwo() {
     for (let i = 0; i < fieldWidth * fieldHeight; i++) {
         let add = Math.floor(i / fieldWidth);
 
-        test = test + " " + add;
+        //test = test + " " + add;
 
         if ((j + add) < fieldWidth) {
             if (square[i] == true) {
                 diagonal[j + fieldWidth]++;
+                test = test + " " + (j + fieldWidth);
             }
         } else {
             if (square[i] == true) {
                 diagonal[j]++;
+                test = test + " " + j;
             }
         }
 
