@@ -59,6 +59,16 @@
     }
 
     function winTwo() {
-        
+        // check if all the squares where correctly found
+        let done = true;
+        for (let i = 0; i < fieldWidth * fieldHeight; i++) {
+            if (square[i] == true && clicked[i] == false) {
+                done = false;
+            }
+        }
+
+        if (done == true) {
+            document.getElementById("ex").innerHTML = "You Won";
+        }
     }
 }

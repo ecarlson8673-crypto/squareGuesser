@@ -62,6 +62,22 @@
         // which game is being played
         var game = 0;
 
+        // the squares that are filled in
+        var square = [];
+        // randomly place squares
+        for (let i = 0; i < fieldWidth * fieldHeight; i++) {
+            if (i < fieldWidth * 3) {
+                square[i] = true;
+            } else {
+                square[i] = false;
+            }
+        }
+        // randomize square position
+        for (let i = square.length - 1; i > 0; i--) {
+            let j = Math.round(Math.random() * (i + 1));
+            [square[i], square[j]] = [square[j], square[i]];
+        }
+
         </script>
     <script src="javascript/createField.js"></script>
     <script src="javascript/functionsForField.js"></script>

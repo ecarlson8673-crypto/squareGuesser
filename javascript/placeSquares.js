@@ -1,19 +1,4 @@
 function placeSquaresOne() {
-    // randomly place squares
-    let square = [];
-    for (let i = 0; i < fieldWidth * fieldHeight; i++) {
-        if (i < fieldWidth * 3) {
-            square[i] = true;
-        } else {
-            square[i] = false;
-        }
-    }
-    // randomize square position
-    for (let i = square.length - 1; i > 0; i--) {
-        let j = Math.round(Math.random() * (i + 1));
-        [square[i], square[j]] = [square[j], square[i]];
-    }
-    
     // find how many squares are in each column
     let j = 0;
     for (let i = 0; i < fieldWidth * fieldHeight; i++) {
@@ -50,21 +35,6 @@ function placeSquaresOne() {
 }
 
 function placeSquaresTwo() {
-    // randomly place squares
-    let square = [];
-    for (let i = 0; i < fieldWidth * fieldHeight; i++) {
-        if (i < fieldWidth * 3) {
-            square[i] = true;
-        } else {
-            square[i] = false;
-        }
-    }
-    // randomize square position
-    for (let i = square.length - 1; i > 0; i--) {
-        let j = Math.round(Math.random() * (i + 1));
-        [square[i], square[j]] = [square[j], square[i]];
-    }
-    
     // for testing
     for (let i = 0; i < square.length; i++) {
         if (square[i] == true) {
