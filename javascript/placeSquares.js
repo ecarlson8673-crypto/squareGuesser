@@ -95,8 +95,11 @@ function placeSquaresTwo() {
 
     // how many squares are in diagonal rows
     j = 0;
+    let test = "";
     for (let i = 0; i < fieldWidth * fieldHeight; i++) {
         let add = Math.floor(i / fieldWidth);
+
+        test = test + " " + add;
 
         if ((j + add) < fieldWidth) {
             if (square[i] == true) {
@@ -129,5 +132,5 @@ function placeSquaresTwo() {
     }
     document.getElementById("leftFieldTwo").innerHTML = value;
 
-    document.getElementById("ex").innerHTML = diagonal;
+    document.getElementById("ex").innerHTML = diagonal + "<br" + test;
 }
