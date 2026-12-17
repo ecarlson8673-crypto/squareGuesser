@@ -82,28 +82,28 @@ function placeSquaresTwo() {
     }
 
     // display the values of the rows and columns
-    let value = "\xa0";
+    let value = "\xa0\xa0";
     for (let i = 0; i < fieldWidth; i++) {
-        value = value + "" + column[i] + "\xa0\xa0\xa0";
+        value = value + "" + column[i] + "\xa0\xa0\xa0\xa0\xa0\xa0";
     }
     document.getElementById("topFieldTwo").innerHTML = value;
     
     value = "";
     for (let i = 0; i < fieldHeight; i++) {
-        value = value + "" + row[i] + "<br>";
+        value = value + "" + row[i] + "<br><br>";
     }
     document.getElementById("leftFieldTwo").innerHTML = value;
 
     // display the values of the diagonal rows
-    value = "\xa0";
+    value = "\xa0\xa0";
     for (let i = fieldWidth; i < fieldWidth * 2 - 1; i++) {
-        value = value + "" + diagonal[i] + "\xa0\xa0\xa0";
+        value = value + "" + diagonal[i] + "\xa0\xa0\xa0\xa0\xa0\xa0";
     }
     document.getElementById("bottomFieldTwo").innerHTML = value;
     
     value = "";
     for (let i = 0; i < fieldHeight; i++) {
-        value = diagonal[i] + "<br>" + value;
+        value = diagonal[i] + "<br><br>" + value;
     }
     document.getElementById("rightFieldTwo").innerHTML = value;
 }
