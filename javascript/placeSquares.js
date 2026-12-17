@@ -16,7 +16,9 @@ function placeSquaresOne() {
 
     // for testing
     for (let i = 0; i < square.length; i++) {
-        document.getElementById(i).innerHTML = "black";
+        if (square[i] == true) {
+            document.getElementById(i).style.backgroundColor = "black";
+        }
     }
 
     // find how many squares are in each column
