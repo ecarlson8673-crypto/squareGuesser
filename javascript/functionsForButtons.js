@@ -37,11 +37,11 @@
         for (let i = 0; i < fieldHeight; i++) {
             for (let j = fieldWidth - 1; j > -1; j--) {
                 if (k == 0) {
-                    document.getElementById((i * fieldHeight) + j).style.backgroundColor = `rgb(${255}, ${200}, ${200})`;
+                    document.getElementById((i * fieldHeight) + j).style.backgroundColor = `rgb(${220}, ${200}, ${200})`;
                 } else if (k == 1) {
-                    document.getElementById((i * fieldHeight) + j).style.backgroundColor = `rgb(${200}, ${255}, ${200})`;
+                    document.getElementById((i * fieldHeight) + j).style.backgroundColor = `rgb(${200}, ${220}, ${200})`;
                 } else if (k == 2) {
-                    document.getElementById((i * fieldHeight) + j).style.backgroundColor = `rgb(${200}, ${200}, ${255})`;
+                    document.getElementById((i * fieldHeight) + j).style.backgroundColor = `rgb(${200}, ${200}, ${220})`;
                 }
 
                 // increase j
