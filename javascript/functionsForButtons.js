@@ -25,28 +25,33 @@
         document.getElementById("Two").style.display = "";
         hide();
         // create the tiles for field two
-        let j = 0;
-        for (let i = fieldWidth * fieldHeight; i > 0; i--) {
+        for (let i = 0; i < fieldWidth * fieldHeight; i++) {
             let div = document.createElement("div");
             div.classList.add("square");
             div.id = i;
-            if (j == 0) {
-                div.style.backgroundColor = `rgb(${255}, ${200}, ${200})`;
-            } else if (j == 1) {
-                div.style.backgroundColor = `rgb(${200}, ${255}, ${200})`;
-            } else if (j == 2) {
-                div.style.backgroundColor = `rgb(${200}, ${200}, ${255})`;
-            }
             document.getElementById("fieldTwo").appendChild(div);
-
-            // increase j
-            if (j <= 2) {
-                j = 0;
-            } else {
-                j++;
-            }
         }
 
+        // color the diagonal tiles
+        let j = 0;
+        for (let i = 0; i < fieldHeight; i++) {
+            for (let j = fieldWidth; j > 0; j--) {
+                if (j == 0) {
+                    document.getElementById((i * fieldHeight) + j).style.backgroundColor = `rgb(${255}, ${200}, ${200})`;
+                } else if (j == 1) {
+                    document.getElementById((i * fieldHeight) + j).style.backgroundColor = `rgb(${200}, ${255}, ${200})`;
+                } else if (j == 2) {
+                    document.getElementById((i * fieldHeight) + j).style.backgroundColor = `rgb(${200}, ${200}, ${255})`;
+                }
+
+                // increase j
+                if (j <= 2) {
+                    j = 0;
+                } else {
+                    j++;
+                }
+            }
+        }
         // set which game is being played
         game = 2;
 
