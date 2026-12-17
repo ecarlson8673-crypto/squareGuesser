@@ -84,7 +84,7 @@ function placeSquaresTwo() {
     // display the values of the rows and columns
     let value = "\xa0\xa0";
     for (let i = 0; i < fieldWidth; i++) {
-        value = value + "" + column[i] + "\xa0\xa0\xa0\xa0\xa0\xa0\xa0";
+        value = value + "" + column[i] + "\xa0\xa0\xa0\xa0\xa0\xa0\xa0\xa0";
     }
     document.getElementById("topFieldTwo").innerHTML = value;
     
@@ -97,7 +97,7 @@ function placeSquaresTwo() {
     // display the values of the diagonal rows
     value = "\xa0\xa0";
     for (let i = fieldWidth; i < fieldWidth * 2 - 1; i++) {
-        value = value + "" + diagonal[i] + "\xa0\xa0\xa0\xa0\xa0\xa0\xa0";
+        value = value + "" + diagonal[i] + "\xa0\xa0\xa0\xa0\xa0\xa0\xa0\xa0";
     }
     document.getElementById("bottomFieldTwo").innerHTML = value;
     
