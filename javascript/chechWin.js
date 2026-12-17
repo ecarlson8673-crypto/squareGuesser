@@ -128,6 +128,7 @@
                 won = false;
             }
         }
+        document.getElementById("ex").innerHTML = inDiagonal + " " + diagonal;
     
         // tell the user they won
         if (won == true) {
