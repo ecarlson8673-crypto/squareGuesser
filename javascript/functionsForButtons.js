@@ -29,38 +29,34 @@
         document.getElementById("Two").style.display = "";
         hide();
         // create the tiles for field two
+        let k = 0;
         for (let i = 0; i < fieldWidth * fieldHeight; i++) {
             let div = document.createElement("div");
             div.classList.add("square");
             div.id = i;
             div.style.width = `${76}px`;
             div.style.height = `${76}px`;
+            // change color of the squares
+            if (k == 0) {
+                div.style.backgroundColor = `rgb(${230}, ${200}, ${200})`;
+                color[i] = `rgb(${230}, ${200}, ${200})`
+            } else if (k == 1) {
+                div.style.backgroundColor = `rgb(${200}, ${230}, ${200})`;
+                color[i] = `rgb(${200}, ${230}, ${200})`;
+            } else if (k == 2) {
+                div.style.backgroundColor = `rgb(${200}, ${200}, ${230})`;
+                color[i] = `rgb(${200}, ${200}, ${230})`;
+            }
             document.getElementById("fieldTwo").appendChild(div);
-        }
-
-        // color the diagonal tiles
-        let k = 0;
-        for (let i = 0; i < fieldHeight; i++) {
-            for (let j = fieldWidth - 1; j > -1; j--) {
-                if (k == 0) {
-                    document.getElementById((i * fieldHeight) + j).style.backgroundColor = `rgb(${230}, ${200}, ${200})`;
-                    color[(i * fieldHeight) + j] = `rgb(${230}, ${200}, ${200})`
-                } else if (k == 1) {
-                    document.getElementById((i * fieldHeight) + j).style.backgroundColor = `rgb(${200}, ${230}, ${200})`;
-                    color[(i * fieldHeight) + j] = `rgb(${200}, ${230}, ${200})`;
-                } else if (k == 2) {
-                    document.getElementById((i * fieldHeight) + j).style.backgroundColor = `rgb(${200}, ${200}, ${230})`;
-                    color[(i * fieldHeight) + j] = `rgb(${200}, ${200}, ${230})`;
-                }
-
-                // increase j
-                if (k >= 2) {
-                    k = 0;
-                } else {
-                    k++;
-                }
+    
+            // increase k
+            if (k >= 2) {
+                k = 0;
+            } else {
+                k++;
             }
         }
+
         // set which game is being played
         game = 2;
 
