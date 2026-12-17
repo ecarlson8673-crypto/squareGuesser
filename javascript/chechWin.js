@@ -88,6 +88,10 @@
         // check diagonal squares
         j = 0;
         let inDiagonal = [];
+        for (let i = 0; i < fieldWidth + fieldHeight - 1; i++) {
+            inDiagonal[i] = 0;
+        }
+
         for (let i = 0; i < fieldWidth * fieldHeight; i++) {
             let add = Math.floor(i / fieldWidth);
 
