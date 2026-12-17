@@ -33,22 +33,22 @@
         }
 
         // color the diagonal tiles
-        let j = 0;
+        let k = 0;
         for (let i = 0; i < fieldHeight; i++) {
             for (let j = fieldWidth; j > 0; j--) {
-                if (j == 0) {
+                if (k == 0) {
                     document.getElementById((i * fieldHeight) + j).style.backgroundColor = `rgb(${255}, ${200}, ${200})`;
-                } else if (j == 1) {
+                } else if (k == 1) {
                     document.getElementById((i * fieldHeight) + j).style.backgroundColor = `rgb(${200}, ${255}, ${200})`;
-                } else if (j == 2) {
+                } else if (k == 2) {
                     document.getElementById((i * fieldHeight) + j).style.backgroundColor = `rgb(${200}, ${200}, ${255})`;
                 }
 
                 // increase j
-                if (j <= 2) {
-                    j = 0;
+                if (k <= 2) {
+                    k = 0;
                 } else {
-                    j++;
+                    k++;
                 }
             }
         }
