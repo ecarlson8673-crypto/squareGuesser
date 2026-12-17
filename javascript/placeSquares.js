@@ -66,11 +66,11 @@ function placeSquaresTwo() {
     }
     
     // for testing
-    /*for (let i = 0; i < square.length; i++) {
+    for (let i = 0; i < square.length; i++) {
         if (square[i] == true) {
             document.getElementById(i).style.backgroundColor = "black";
         }
-    }*/
+    }
     
     // find how many squares are in each column
     let j = 0;
