@@ -13,14 +13,7 @@ function placeSquaresOne() {
         let j = Math.round(Math.random() * (i + 1));
         [square[i], square[j]] = [square[j], square[i]];
     }
-
-    // for testing
-    for (let i = 0; i < square.length; i++) {
-        if (square[i] == true) {
-            document.getElementById(i).style.backgroundColor = "black";
-        }
-    }
-
+    
     // find how many squares are in each column
     let j = 0;
     for (let i = 0; i < fieldWidth * fieldHeight; i++) {
@@ -34,14 +27,14 @@ function placeSquaresOne() {
             j++;
         }
     }
-
+    
     // find how many squares are in each row
     for (let i = 0; i < fieldWidth * fieldHeight; i++) {
         if (square[i] == true) {
             row[Math.floor(i / fieldHeight)]++;
         }
     }
-
+    
     // display the values of the rows and columns
     let value = "\xa0";
     for (let i = 0; i < fieldWidth; i++) {
@@ -71,7 +64,14 @@ function placeSquaresTwo() {
         let j = Math.round(Math.random() * (i + 1));
         [square[i], square[j]] = [square[j], square[i]];
     }
-
+    
+    // for testing
+    for (let i = 0; i < square.length; i++) {
+        if (square[i] == true) {
+            document.getElementById(i).style.backgroundColor = "black";
+        }
+    }
+    
     // find how many squares are in each column
     let j = 0;
     for (let i = 0; i < fieldWidth * fieldHeight; i++) {
