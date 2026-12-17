@@ -97,7 +97,7 @@
 #bottomFieldTwo {
     position: absolute;
     left: calc(50% - 160px);
-    top: calc(50% + 190px);
+    top: calc(50% + 195px);
     width: 400px;
     font-size: 195%;
 }
