@@ -109,7 +109,7 @@ function placeSquaresTwo() {
         }
 
         // increase j
-        if (j == fieldWidth) {
+        if (j == fieldWidth - 1) {
             j = 0;
         } else {
             j++;
