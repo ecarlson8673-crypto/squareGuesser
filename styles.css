@@ -87,3 +87,17 @@
     height: 400px;
     font-size: 210%;
 }
+#rightFieldTwo {
+    position: absolute;
+    left: calc(50% + 205px);
+    top: calc(50% - 200px);
+    height: 400px;
+    font-size: 210%;
+}
+#bottomFieldTwo {
+    position: absolute;
+    left: calc(50% - 200px);
+    top: calc(50% + 200px);
+    width: 400px;
+    font-size: 195%;
+}

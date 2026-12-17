@@ -134,5 +134,18 @@ function placeSquaresTwo() {
     }
     document.getElementById("leftFieldTwo").innerHTML = value;
 
+    // display the values of the diagonal rows
+    value = "\xa0";
+    for (let i = fieldWidth; i < fieldWidth * 2; i++) {
+        value = value + "" + diagonal[i] + "\xa0\xa0\xa0";
+    }
+    document.getElementById("bottomFieldTwo").innerHTML = value;
+    
+    value = "";
+    for (let i = 0; i < fieldHeight - 1; i++) {
+        value = diagonal[i] + "<br>" + value;
+    }
+    document.getElementById("rightFieldTwo").innerHTML = value;
+
     document.getElementById("ex").innerHTML = diagonal + "<br>" + test;
 }
