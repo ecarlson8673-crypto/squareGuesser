@@ -35,7 +35,7 @@
         // color the diagonal tiles
         let k = 0;
         for (let i = 0; i < fieldHeight; i++) {
-            for (let j = fieldWidth; j > 0; j--) {
+            for (let j = fieldWidth - 1; j > -1; j--) {
                 if (k == 0) {
                     document.getElementById((i * fieldHeight) + j).style.backgroundColor = `rgb(${255}, ${200}, ${200})`;
                 } else if (k == 1) {
