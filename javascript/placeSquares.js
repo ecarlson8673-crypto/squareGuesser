@@ -132,5 +132,5 @@ function placeSquaresTwo() {
     }
     document.getElementById("leftFieldTwo").innerHTML = value;
 
-    document.getElementById("ex").innerHTML = diagonal + "<br" + test;
+    document.getElementById("ex").innerHTML = diagonal + "<br>" + test;
 }
