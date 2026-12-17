@@ -90,14 +90,14 @@
 #rightFieldTwo {
     position: absolute;
     left: calc(50% + 200px);
-    top: calc(50% - 195px);
+    top: calc(50% - 160px);
     height: 400px;
     font-size: 210%;
 }
 #bottomFieldTwo {
     position: absolute;
-    left: calc(50% - 195px);
-    top: calc(50% + 195px);
+    left: calc(50% - 160px);
+    top: calc(50% + 190px);
     width: 400px;
     font-size: 195%;
 }
