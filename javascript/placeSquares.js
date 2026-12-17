@@ -14,6 +14,11 @@ function placeSquaresOne() {
         [square[i], square[j]] = [square[j], square[i]];
     }
 
+    // for testing
+    for (let i = 0; i < square.length; i++) {
+        document.getElementById(i).innerHTML = "black";
+    }
+
     // find how many squares are in each column
     let j = 0;
     for (let i = 0; i < fieldWidth * fieldHeight; i++) {
