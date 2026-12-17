@@ -75,7 +75,7 @@
 }
 #topFieldTwo {
     position: absolute;
-    left: calc(50% - 195px);
+    left: calc(50% - 185px);
     bottom: calc(50% + 200px);
     width: 400px;
     font-size: 195%;
@@ -83,20 +83,20 @@
 #leftFieldTwo {
     position: absolute;
     right: calc(50% + 205px);
-    top: calc(50% - 205px);
+    top: calc(50% - 160px);
     height: 400px;
     font-size: 210%;
 }
 #rightFieldTwo {
     position: absolute;
     left: calc(50% + 200px);
-    top: calc(50% - 160px);
+    top: calc(50% - 120px);
     height: 400px;
     font-size: 210%;
 }
 #bottomFieldTwo {
     position: absolute;
-    left: calc(50% - 160px);
+    left: calc(50% - 120px);
     top: calc(50% + 195px);
     width: 400px;
     font-size: 195%;
