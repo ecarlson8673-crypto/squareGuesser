@@ -25,7 +25,7 @@
         document.getElementById("Two").style.display = "";
         hide();
         // create the tiles for field two
-        let j = 0;
+        let j = 2;
         for (let i = 0; i < fieldWidth * fieldHeight; i++) {
             let div = document.createElement("div");
             div.classList.add("square");
@@ -40,10 +40,10 @@
             document.getElementById("fieldTwo").appendChild(div);
 
             // increase j
-            if (j >= 2) {
-                j = 0;
+            if (j <= 0) {
+                j = 2;
             } else {
-                j++;
+                j--;
             }
         }
 
