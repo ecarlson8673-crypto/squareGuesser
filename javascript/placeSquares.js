@@ -101,7 +101,7 @@ function placeSquaresTwo() {
 
         //test = test + " " + add;
 
-        if ((j + add) < fieldWidth) {
+        if ((j + add) > fieldWidth) {
             if (square[i] == true) {
                 diagonal[j + fieldWidth]++;
             }
