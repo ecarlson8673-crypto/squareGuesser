@@ -7,7 +7,7 @@ function mouseDown(event) {
         if (clicked[Number(currentID)] == false) {
             document.getElementById(currentID).style.backgroundColor = `rgb(${90}, ${120}, ${225})`;
         } else {
-            document.getElementById(currentID).style.backgroundColor = `rgb(${200}, ${200}, ${200})`;
+            document.getElementById(currentID).style.backgroundColor = color[Number(currentID)];
         }
         clicked[Number(currentID)] = !clicked[Number(currentID)];
     }

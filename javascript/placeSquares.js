@@ -35,13 +35,6 @@ function placeSquaresOne() {
 }
 
 function placeSquaresTwo() {
-    // for testing
-    for (let i = 0; i < square.length; i++) {
-        if (square[i] == true) {
-            document.getElementById(i).style.backgroundColor = "black";
-        }
-    }
-    
     // find how many squares are in each column
     let j = 0;
     for (let i = 0; i < fieldWidth * fieldHeight; i++) {
@@ -65,7 +58,6 @@ function placeSquaresTwo() {
 
     // how many squares are in diagonal rows
     j = 0;
-    let test = "";
     for (let i = 0; i < fieldWidth * fieldHeight; i++) {
         let add = Math.floor(i / fieldWidth);
 
@@ -75,12 +67,10 @@ function placeSquaresTwo() {
             if (square[i] == true) {
                 diagonal[j + fieldWidth - 2]++;
             }
-            test = test + " " + (j + fieldWidth);
         } else {
             if (square[i] == true) {
                 diagonal[j]++;
             }
-            test = test + " " + j;
         }
 
         // increase j
@@ -116,6 +106,4 @@ function placeSquaresTwo() {
         value = diagonal[i] + "<br>" + value;
     }
     document.getElementById("rightFieldTwo").innerHTML = value;
-
-    document.getElementById("ex").innerHTML = diagonal + "<br>" + test;
 }

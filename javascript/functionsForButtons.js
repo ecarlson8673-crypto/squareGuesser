@@ -29,6 +29,7 @@
             let div = document.createElement("div");
             div.classList.add("square");
             div.id = i;
+            color[i] = `rgb(${200}, ${200}, ${200})`;
             document.getElementById("fieldTwo").appendChild(div);
         }
 
@@ -38,10 +39,13 @@
             for (let j = fieldWidth - 1; j > -1; j--) {
                 if (k == 0) {
                     document.getElementById((i * fieldHeight) + j).style.backgroundColor = `rgb(${230}, ${200}, ${200})`;
+                    color[i] = `rgb(${230}, ${200}, ${200})`
                 } else if (k == 1) {
                     document.getElementById((i * fieldHeight) + j).style.backgroundColor = `rgb(${200}, ${230}, ${200})`;
+                    color[i] = `rgb(${200}, ${230}, ${200})`;
                 } else if (k == 2) {
                     document.getElementById((i * fieldHeight) + j).style.backgroundColor = `rgb(${200}, ${200}, ${230})`;
+                    color[i] = `rgb(${200}, ${200}, ${230})`;
                 }
 
                 // increase j
