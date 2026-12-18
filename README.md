@@ -14,10 +14,10 @@ Win by filling out the board like
 The harder game has the number of squares in each row, column and diagonal. Like the easy, the number on the top and left are the number of squares in each row and column. The numbers on the bottom and right are the number of squares in each diagonal row. Once the correct number of squares is in each row, column and diagonal you win.
 
 The board will look like this
-
+![game board](<pictures/Screenshot 2026-12-17 8.47.48 PM.png>)
 
 Win by filling out the board like this
-
+![game board filled out](<pictures/Screenshot 2026-12-17 8.51.52 PM.png>)
 
 # Why?
 I came up with the idea for this profect after playing Sodoku. After thinking about the idea for several weeks I desided to make it. Unfotunately the game is not as fun to play as I thought it would be.
