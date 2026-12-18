@@ -93,3 +93,47 @@
     width: 400px;
     font-size: 195%;
 }
+
+#topFieldThree {
+    position: absolute;
+    left: calc(50% - 195px);
+    bottom: calc(50% + 200px);
+    width: 400px;
+    font-size: 195%;
+}
+#leftFieldThree {
+    position: absolute;
+    right: calc(50% + 205px);
+    top: calc(50% - 205px);
+    height: 400px;
+    font-size: 210%;
+}
+
+#topFieldFour {
+    position: absolute;
+    left: calc(50% - 185px);
+    bottom: calc(50% + 200px);
+    width: 400px;
+    font-size: 195%;
+}
+#leftFieldFour {
+    position: absolute;
+    right: calc(50% + 205px);
+    top: calc(50% - 170px);
+    height: 400px;
+    font-size: 210%;
+}
+#rightFieldFour {
+    position: absolute;
+    left: calc(50% + 200px);
+    top: calc(50% - 125px);
+    height: 400px;
+    font-size: 210%;
+}
+#bottomFieldFour {
+    position: absolute;
+    left: calc(50% - 130px);
+    top: calc(50% + 195px);
+    width: 400px;
+    font-size: 195%;
+}
