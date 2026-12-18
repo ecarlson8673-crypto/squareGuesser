@@ -5,7 +5,7 @@
     let day = currentDate.getDay();
     let month = currentDate.getMonth();
     let year = currentDate.getFullYear();
-    let working = Math.sin(date / year) + "";
+    let working = Math.sin(date * year) + "";
     working = working.replace(".", "");
     let working2 = Math.cos(day / month) + "";
     working2 = working2.replace(".", "");
