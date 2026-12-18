@@ -8,3 +8,10 @@ The easier game has number on the top and left of the square field. These number
 
 # Harder
 The harder game has the number of squares in each row, column and diagonal. Like the easy, the number on the top and left are the number of squares in each row and column. The numbers on the bottom and right are the number of squares in each diagonal row. Once the correct number of squares is in each row, column and diagonal you win.
+
+# Why?
+I came up with the idea for this profect after playing Sodoku. After thinking about the idea for several weeks I desided to make it. Unfotunately the game is not as fun to play as I thought it would be.
+
+# Play it here
+Play the game here: https://ecarlson8673-crypto.github.io/squareGuesser/
+Thank You for reading this! Have Fun!
