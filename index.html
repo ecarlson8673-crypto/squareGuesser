@@ -9,7 +9,7 @@
         <button id="hard" onclick="hard()">Daily Challenge: Hard</button>
 
         <div id="One">
-            <div id="fieldOne"></div>
+            <div class="field"></div>
 
             <!-- the numbers around the field-->
             <div id="topFieldOne"></div>
@@ -17,14 +17,33 @@
         </div>
 
         <div id="Two">
-            <div id="fieldTwo"></div>
+            <div class="field"></div>
 
-            <!-- the nubmers around the field -->
+            <!-- the numbers around the field -->
             <div id="topFieldTwo"></div>
             <div id="leftFieldTwo"></div>
             <div id="rightFieldTwo"></div>
             <div id="bottomFieldTwo"></div>
         </div>
+
+        <div id="Three">
+            <div class="field"></div>
+
+            <!-- the numbers around the field -->
+            <div id="topFieldThree"></div>
+            <div id="leftFieldThree"></div>
+        </div>
+
+        <div id="Four">
+            <div class="field"></div>
+
+            <!-- the numbers around the field -->
+            <div id="leftFieldFour"></div>
+            <div id="topFieldFour"></div>
+            <div id="rightFieldFour"></div>
+            <div id="bottomFieldFour"></div>
+        </div>
+
         <div id="ex"></div>
     </body>
     <script>
@@ -33,6 +52,10 @@
         document.getElementById("One").style.display = "none";
         // field two
         document.getElementById("Two").style.display = "none";
+        // field three
+        document.getElementById("Three").style.display = "none";
+        // field four
+        document.getElementById("Four").style.display = "none";
 
         // global variables
         // number of tiles across and high
