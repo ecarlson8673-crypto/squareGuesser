@@ -151,8 +151,8 @@ button:active {
 
 #win {
     position: absolute;
-    left: calc(50% - 200px);
-    top: calc(50% - 250px);
+    left: calc(50% - 250px);
+    top: calc(50% - 300px);
     font-size: 40px;
     z-index: 10;
 }
