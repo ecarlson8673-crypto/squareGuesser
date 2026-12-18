@@ -156,3 +156,10 @@ button:active {
     font-size: 40px;
     z-index: 10;
 }
+
+#logo {
+  position: fixed;
+  right: 5px;
+  bottom: 0px;
+  z-index: 100;
+}
