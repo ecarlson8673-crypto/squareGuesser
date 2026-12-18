@@ -11,7 +11,7 @@
             div.classList.add("square");
             div.id = i;
             color[i] = `rgb(${200}, ${200}, ${200})`;
-            document.getElementById("fieldOne").appendChild(div);
+            document.getElementsByClassName("field")[1].appendChild(div);
         }
 
         // set which game is being played
@@ -47,7 +47,7 @@
                 div.style.backgroundColor = `rgb(${200}, ${200}, ${230})`;
                 color[i] = `rgb(${200}, ${200}, ${230})`;
             }
-            document.getElementById("fieldTwo").appendChild(div);
+            document.getElementsByClassName("field")[2].appendChild(div);
     
             // increase k
             if (k >= 2) {
@@ -69,6 +69,8 @@
         document.getElementById("welcome").style.display = "none";
         document.getElementById("easy").style.display = "none";
         document.getElementById("hard").style.display = "none";
+        document.getElementById("easyRepeat").style.display = "none";
+        document.getElementById("hardRepeat").style.display = "none";
     }
 }
 
