@@ -48,7 +48,7 @@ function placeSquaresTwo() {
 
     // place squares
     for (let i = 0; i < fieldWidth * fieldHeight; i++) {
-        square[i] = Number(number[i * 10]) < (lessThan + 1);
+        square[i] = Number(number[i * 10]) < (lessThan + 3);
     }
 
     // find how many squares are in each column
