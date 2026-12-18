@@ -154,4 +154,5 @@ button:active {
     left: calc(50% - 100px);
     top: 40%;
     font-size: 40px;
+    z-index: 10;
 }
