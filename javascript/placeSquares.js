@@ -7,8 +7,6 @@ function placeSquaresOne() {
         square[i] = Number(number[i]) < lessThan;
     }
 
-    document.getElementById("ex").innerHTML = square;
-
     // find how many squares are in each column
     let j = 0;
     for (let i = 0; i < fieldWidth * fieldHeight; i++) {
@@ -45,6 +43,14 @@ function placeSquaresOne() {
 }
 
 function placeSquaresTwo() {
+    // get the number to randomize squares predictably
+    let lessThan = threshold();
+
+    // place squares
+    for (let i = 0; i < fieldWidth * fieldHeight; i++) {
+        square[i] = Number(number[i]) < lessThan;
+    }
+
     // find how many squares are in each column
     let j = 0;
     for (let i = 0; i < fieldWidth * fieldHeight; i++) {
