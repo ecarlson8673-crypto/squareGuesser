@@ -29,14 +29,14 @@
 #easyRepeat {
     position: absolute;
     right: calc(50% + 25px);
-    top: 30%;
+    top: 35%;
     font-size: 2vw;
     border-width: 5px;
 }
 #hardRepeat {
     position: absolute;
     left: calc(50% + 25px);
-    top: 30%;
+    top: 35%;
     font-size: 2vw;
     border-width: 5px;
 }
