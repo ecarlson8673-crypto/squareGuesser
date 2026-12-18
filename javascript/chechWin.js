@@ -3,13 +3,13 @@
     // check if the player has won every time the mouse is pressed
     document.addEventListener("mousedown", checkWin);
     function checkWin() {
-        if (game == 1) {
-            winOne();
-        } else if (game == 2) {
-            winTwo();
+        if (game == 1 || game == 3) {
+            winOneThree();
+        } else if (game == 2 || game == 4) {
+            winTwoFour();
         }
     }
-    function winOne() {
+    function winOneThree() {
         let inColumn = [];
         for (let i = 0; i < fieldWidth; i++) {
             inColumn[i] = 0;
@@ -58,7 +58,7 @@
 
     }
 
-    function winTwo() {
+    function winTwoFour() {
         let inColumn = [];
         for (let i = 0; i < fieldWidth; i++) {
             inColumn[i] = 0;
