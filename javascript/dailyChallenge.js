@@ -15,26 +15,27 @@
     number = number.replaceAll(".", "").replaceAll("-", "");
 }
 
-function threshold() {
+function threshold(lengthOfNumber, goalNumber) {
     let numberOfSquares = 0;
     let i = 0;
-    while (numberOfSquares < fieldWidth * 2) {
+    let numberHere = number.substring(0, lengthOfNumber - 1);
+    while (numberOfSquares < goalNumber) {
         if (i == 0) {
-            numberOfSquares = number.match(/[0]/gi).length;
+            numberOfSquares = numberHere.match(/[0]/gi).length;
         } else if (i == 1) {
-            numberOfSquares = number.match(/[0-1]/gi).length;
+            numberOfSquares = numberHere.match(/[0-1]/gi).length;
         } else if (i == 2) {
-            numberOfSquares = number.match(/[0-2]/gi).length;
+            numberOfSquares = numberHere.match(/[0-2]/gi).length;
         } else if (i == 3) {
-            numberOfSquares = number.match(/[0-3]/gi).length;
+            numberOfSquares = numberHere.match(/[0-3]/gi).length;
         } else if (i == 4) {
-            numberOfSquares = number.match(/[0-4]/gi).length;
+            numberOfSquares = numberHere.match(/[0-4]/gi).length;
         } else if (i == 5) {
-            numberOfSquares = number.match(/[0-5]/gi).length;
+            numberOfSquares = numberHere.match(/[0-5]/gi).length;
         } else if (i == 6) {
-            numberOfSquares = number.match(/[0-6]/gi).length;
+            numberOfSquares = numberHere.match(/[0-6]/gi).length;
         } else if (i == 7) {
-            numberOfSquares = number.match(/[0-7]/gi).length;
+            numberOfSquares = numberHere.match(/[0-7]/gi).length;
         }
         i++;
 
