@@ -8,7 +8,8 @@ function squarePosition() {
 
     let working1 = Math.sin(date * year) + "";
     let working2 = Math.cos(day / month * date) + "";
-    let number = working1 + "" + working2;
+    let working3 = (Math.PI * date * day * month) + "";
+    let number = working1 + "" + working2 + "" + working3;
     number = number.replaceAll(".", "").replaceAll("-", "");
     
     document.getElementById("ex").innerHTML = number;
@@ -41,7 +42,7 @@ function squarePosition() {
         }
     }
 
-    return number.match(/[0-3]/gi);
+    return number.length + " : " + (i - 1);
 }
 
 document.getElementById("ex").innerHTML = squarePosition();
