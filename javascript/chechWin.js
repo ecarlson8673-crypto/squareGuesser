@@ -51,7 +51,7 @@
     
         // tell the user they won
         if (won == true) {
-            document.getElementById("won").innerHTML = "You Won! To play again reload.";
+            document.getElementById("win").innerHTML = "You Won! To play again reload.";
         }
     }
 
@@ -133,7 +133,7 @@
     
         // tell the user they won
         if (won == true) {
-            document.getElementById("won").innerHTML = "You Won! To play again reload.";
+            document.getElementById("win").innerHTML = "You Won! To play again reload.";
         }
     }
 }

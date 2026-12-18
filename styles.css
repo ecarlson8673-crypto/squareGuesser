@@ -149,7 +149,7 @@ button:active {
     font-size: 195%;
 }
 
-#won {
+#win {
     position: absolute;
     left: calc(50% - 100px);
     top: 40%;
