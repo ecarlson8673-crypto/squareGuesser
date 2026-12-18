@@ -148,3 +148,10 @@ button:active {
     width: 400px;
     font-size: 195%;
 }
+
+#won {
+    position: absolute;
+    left: calc(50% - 100px);
+    top: 40%;
+    font-size: 40px;
+}

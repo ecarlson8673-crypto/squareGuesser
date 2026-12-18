@@ -51,11 +51,8 @@
     
         // tell the user they won
         if (won == true) {
-            document.getElementById("ex").innerHTML = "You Won";
-        }/* else {
-            document.getElementById("ex").innerHTML = inColumn + " " + inRow;
-        }*/
-
+            document.getElementById("won").innerHTML = "You Won! To play again reload.";
+        }
     }
 
     function winTwoFour() {
@@ -136,7 +133,7 @@
     
         // tell the user they won
         if (won == true) {
-            document.getElementById("ex").innerHTML = "You Won";
+            document.getElementById("won").innerHTML = "You Won! To play again reload.";
         }
     }
 }
