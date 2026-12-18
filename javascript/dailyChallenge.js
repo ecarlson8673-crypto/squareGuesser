@@ -44,5 +44,5 @@ function threshold() {
         }
     }
 
-    return i;
+    return (i - 1);
 }
