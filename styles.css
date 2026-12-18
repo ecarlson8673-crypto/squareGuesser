@@ -14,28 +14,28 @@
 }
 #easy {
     position: absolute;
-    right: 50%;
+    left: calc(50% - 50px);
     top: 25%;
     font-size: 2vw;
     border-width: 5px;
 }
 #hard {
     position: absolute;
-    right: 50%;
+    left: calc(50% - 50px);
     top: 33%;
     font-size: 2vw;
     border-width: 5px;
 }
 #easyRepeat {
     position: absolute;
-    right: 50%;
+    left: calc(50% - 50px);
     top: 41%;
     font-size: 2vw;
     border-width: 5px;
 }
 #hardRepeat {
     position: absolute;
-    right: 50%;
+    left: calc(50% - 50px);
     top: 49%;
     font-size: 2vw;
     border-width: 5px;
