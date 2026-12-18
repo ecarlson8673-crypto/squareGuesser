@@ -1,4 +1,12 @@
 function placeSquaresOne() {
+    // get the number to randomize squares predictably
+    let lessThan = threshold();
+
+    // place the squares
+    for (let i = 0; i < fieldWidth * fieldHeight; i++) {
+        square[i] = Number(number[i]) < lessThan;
+    }
+
     // find how many squares are in each column
     let j = 0;
     for (let i = 0; i < fieldWidth * fieldHeight; i++) {

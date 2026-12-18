@@ -1,4 +1,4 @@
-function squarePosition() {
+function threshhold() {
     // randomize the squares based on the date
     let currentDate = new Date();
     let date = currentDate.getDate();
@@ -11,10 +11,8 @@ function squarePosition() {
     let working3 = (Math.PI * date * day * month) + "";
     let working4 = (Math.E * month * year * day) + "";
     let working5 = (Math.log10(date * month)) + "";
-    let number = working1 + "" + working2 + "" + working3 + "" + working4 + "" + working5;
+    number = working1 + "" + working2 + "" + working3 + "" + working4 + "" + working5;
     number = number.replaceAll(".", "").replaceAll("-", "");
-    
-    document.getElementById("ex").innerHTML = number;
     
     let numberOfSquares = 0;
     let i = 0;
@@ -44,7 +42,5 @@ function squarePosition() {
         }
     }
 
-    return number.length + " : " + (i - 1) + "<br>" + number;
+    return (i - 1);
 }
-
-document.getElementById("ex").innerHTML = squarePosition();
