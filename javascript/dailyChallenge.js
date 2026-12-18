@@ -1,11 +1,11 @@
-function threshhold() {
+{
     // randomize the squares based on the date
     let currentDate = new Date();
     let date = currentDate.getDate();
     let day = currentDate.getDay();
     let month = currentDate.getMonth();
     let year = currentDate.getFullYear();
-
+    
     let working1 = Math.sin(date * year) + "";
     let working2 = Math.cos(day / month * date) + "";
     let working3 = (Math.PI * date * day * month) + "";
@@ -13,7 +13,9 @@ function threshhold() {
     let working5 = (Math.log10(date * month)) + "";
     number = working1 + "" + working2 + "" + working3 + "" + working4 + "" + working5;
     number = number.replaceAll(".", "").replaceAll("-", "");
-    
+}
+
+function threshhold() {
     let numberOfSquares = 0;
     let i = 0;
     while (numberOfSquares < fieldWidth * 2) {
@@ -42,5 +44,5 @@ function threshhold() {
         }
     }
 
-    return (i - 1);
+    return i;
 }

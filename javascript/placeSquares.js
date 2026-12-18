@@ -7,6 +7,8 @@ function placeSquaresOne() {
         square[i] = Number(number[i]) < lessThan;
     }
 
+    document.getElementById("ex").innerHTML = square;
+
     // find how many squares are in each column
     let j = 0;
     for (let i = 0; i < fieldWidth * fieldHeight; i++) {
