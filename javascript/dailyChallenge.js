@@ -15,7 +15,7 @@
     number = number.replaceAll(".", "").replaceAll("-", "");
 }
 
-function threshhold() {
+function threshold() {
     let numberOfSquares = 0;
     let i = 0;
     while (numberOfSquares < fieldWidth * 2) {
