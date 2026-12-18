@@ -5,10 +5,11 @@
     let day = currentDate.getDay();
     let month = currentDate.getMonth();
     let year = currentDate.getFullYear();
-    let working = Math.sin(date * year) + "";
-    working = working.replace(".", "");
+
+    let working1 = Math.sin(date * year) + "";
     let working2 = Math.cos(day / month) + "";
-    working2 = working2.replace(".", "");
-    let number = working + "" + working2;
+    let number = working1 + "" + working2;
+    number = number.replaceAll(".", "").replaceAll("-", "");
+    
     document.getElementById("ex").innerHTML = number;
 }
