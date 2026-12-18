@@ -11,7 +11,7 @@
             div.classList.add("square");
             div.id = i;
             color[i] = `rgb(${200}, ${200}, ${200})`;
-            document.getElementsByClassName("field")[1].appendChild(div);
+            document.getElementsByClassName("field")[0].appendChild(div);
         }
 
         // set which game is being played
@@ -47,7 +47,7 @@
                 div.style.backgroundColor = `rgb(${200}, ${200}, ${230})`;
                 color[i] = `rgb(${200}, ${200}, ${230})`;
             }
-            document.getElementsByClassName("field")[2].appendChild(div);
+            document.getElementsByClassName("field")[1].appendChild(div);
     
             // increase k
             if (k >= 2) {
