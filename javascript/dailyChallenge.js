@@ -41,7 +41,7 @@ function squarePosition() {
         }
     }
 
-    return i - 1;
+    return number.match(/[0-3]/gi);
 }
 
 document.getElementById("ex").innerHTML = squarePosition();
